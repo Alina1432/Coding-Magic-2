@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="head">
+        <img class="head_img" src="./img/logo-magic.png" alt="logo">
+        <div class="head_div">
+            <div class="head_div--container--interactive">
+                <button class="head_div--container--interactive--btn" id="interactiveBtn">Інтерактив v</button>
+                <div class="head_div--container--interactive--dropdown" id="interactiveMenu">
+                    <div class="head_div--container--interactive--dropdown--item">Числовий</div>
+                    <div class="head_div--container--interactive--dropdown--item">Ігровий</div>
+                    <div class="head_div--container--interactive--dropdown--item">Ознайомчий</div>
+                </div>
+            </div>
+            <p class="head_div--container--team">Наша команда</p>
+            <p class="head_div--container--team">Контакти</p>
+        </div>
+        <div class="head_div--content">
+            <div id="theme" class="theme-switch">
+                <div class="switch-base">
+                    <img id="theme-icon" src="./img/sun.png" alt="theme">
+                </div>
+            </div>
+            <p class="head_div--content--text">Вітаю, <span id="username">User</span> ! </p>
+        </div>
+    </header>
+
+        <main>
+            <div class="main_wrapper">
+                <section class="year">
+                    <div class="year_container">
+                        <h1 class="year_container--title">Популярні інтерактивні ігри</h1>
+                        <div class="year_container--divider"></div>
+                        
+                        <div class="year_container--content">
+                            <h3 class="year_container--content--subtitle">Перевір в який рік ти народився</h3>
+                            
+                            <div class="year_container--content--search">
+                                <div class="year_form--group">
+                                    <input type="number" id="yearInput" class="year_input" placeholder="Введіть рік народження">
+                                    <button id="checkBtn" class="year_button">
+                                        <img src="./img/search.png" alt="search">
+                                    </button>
+                                </div>
+                                <p id="resultText" class="year_result"></p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+        
+                <section class="guess">
+                    <div class="guess_div"></div>
+
+                    <div class="guess_container">
+                        <h3 class="guess_container--title">Вгадай число, яке загадав комп’ютер</h3>
+
+                        <div class="guess_container--content">
+                            <div class="guess_container--content--card">
+                                <input type="number" id="guessInput" class="guess_container--content--card--input" placeholder="Введіть число">
+                                <button id="btnGuess" class="guess_container--content--card--btn">
+                                    <img src="./img/search.png" alt="search">
+                                </button>
+                            </div>
+                            <p id="resultGuess" class="guess_container--content--result"></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="game">
+                    <div class="game_div"></div>
+
+                    <div class="game_container">
+                        <h3 class="game_container--title">Камінь - ножиці - папір</h3>
+                        <div class="game_container--choices">
+                            <img src="./img/stone.png" alt="stone" class="game_container--choices--img" data-choice="rock">
+                            <img src="./img/scissors.png" alt="scissors" class="game_container--choices--img" data-choice="scissors">
+                            <img src="./img/paper.png" alt="paper" class="game_container--choices--img" data-choice="paper">
+                        </div>
+
+                        <div class="game_container--result" id="rpsResult">Оберіть варіант</div>
+
+                        <div class="game_container--score">
+                            <p class="game_container--score--text">Рахунок:</p>
+                            <p class="game_container--score--text">Комп'ютер - <span id="rpsComputerScore">0</span></p>
+                            <p class="game_container--score--text">Ви - <span id="rpsUserScore" class="game_container--score--text--spa">0</span></p>
+                        </div>
+
+                        <button class="game_container--reset" id="rpsResetBtn">Варіант комп’ютера</button>
+                    </div>
+                </section>
+
+                <section class="calculator">
+                    <div class="calculator_div"></div>
+
+                    <h3 class="calculator_title">Калькулятор</h3>
+                    <div class="calculator_container">
+                        <input type="number" id="num1" placeholder="Введіть число" class="calculator_container--input">
+
+                        <div class="calculator_container--content">
+                            <button class="calculator_container--content--btn" data-op="add">+</button>
+                            <button class="calculator_container--content--btn" data-op="multiply">*</button>
+                            <button class="calculator_container--content--btn" data-op="subtract">-</button>
+                            <button class="calculator_container--content--btn" data-op="divide">/</button>
+                        </div>
+
+                        <input type="number" id="num2" placeholder="Введіть число" class="calculator_container--input">
+                        <button id="equals" class="calculator_container--equals">=</button>
+                        <input type="text" id="result" placeholder="Результат" class="calculator_container--input" readonly>
+                    </div>
+                </section>
+
+                <section class="time"> 
+                    <div class="time_div"></div> 
+
+                    <h3 class="time_title">Калькулятор часу</h3> 
+
+                    <div class="time_container"> 
+                        <input type="number" id="guessInput" class="time_container--input" placeholder="Введіть число"> 
+                        <button id="btnGuess" class="time_container--btn"> 
+                            <img src="./img/search.png" alt="search"> 
+                        </button> 
+
+                        <div class="time_container--div"></div>
+
+                        <p class="time_container--text"></p>
+                    </div>
+                    
+                    <div class="time_div"></div> 
+                </section>
+
+                <section class="game-container">
+                    <div class="background"></div>
+                    <img id="dino" src="./img/dino.png" alt="Dino">
+                    <div id="score">0</div>
+                    <div id="jump-count">Jumps: 0</div>
+                    <div id="message" class="hidden">GAME OVER! Press SPACE to restart</div>
+                </section>
+            </div>
+        </main>
+
+
+
+    <!-- затемнення фону -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Перша модалка -->
+    <div id="firstModal" class="modal">
+        <div class="modal_card">
+            <button class="modal_card--close" id="closeFirst">✕</button>
+
+            <p class="modal_card--text">Привіт!</p>
+            <p class="modal_card--text">Ви потрапили на сайт інтерактивних ігор та завдань</p>
+            <p class="modal_card--text">Надіємось, що вам сподобається і ви отримаєте позитивні емоції!</p>
+            <p class="modal_card--text">Бажаємо Вам гарно провести час!</p>
+
+            <p class="modal_card--name">Введіть своє ім’я:</p>
+            <input type="text" id="nameInput" placeholder="Ваше ім’я..." class="modal_card--input">
+            <button id="saveBtn" class="modal_card--btn">Зберегти</button>
+        </div>
+    </div>
+
+    <!-- Друга модалка -->
+    <div id="secondModal" class="modal">
+        <div class="modal_card">
+            <button class="modal_card--close" id="closeSecond">✕</button>
+            <h2 class="modal_card--title">Дякую за підписку!</h2>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
